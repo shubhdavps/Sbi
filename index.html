@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SBI Account | Shubham Kumar</title>
+<style>
+    body{
+        margin:0;
+        font-family:Arial, Helvetica, sans-serif;
+        background:#0a1a2a;
+        color:white;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+
+    .card{
+        width:350px;
+        background:#11273b;
+        padding:25px;
+        border-radius:15px;
+        box-shadow:0 0 20px rgba(0,0,0,0.4);
+        border:1px solid rgba(255,255,255,0.1);
+    }
+
+    .bank-logo{
+        font-size:26px;
+        font-weight:700;
+        color:#00a2e8;
+        text-align:center;
+        margin-bottom:15px;
+    }
+
+    .label{
+        font-size:14px;
+        color:#b8c7d3;
+        margin-bottom:5px;
+    }
+
+    .balance{
+        font-size:32px;
+        font-weight:700;
+        margin-bottom:20px;
+    }
+
+    .acc-box{
+        background:#0e1f32;
+        padding:12px;
+        border-radius:10px;
+        border:1px solid rgba(255,255,255,0.1);
+        font-size:16px;
+    }
+
+    .footer{
+        margin-top:20px;
+        text-align:center;
+        font-size:12px;
+        color:#94a3b8;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="bank-logo">SBI Bank</div>
+
+    <div class="label">Available Balance</div>
+    <div class="balance" id="bal">₹234,528</div>
+
+    <div class="label">Account Number</div>
+    <div class="acc-box">XXXX XXXX XXXX 2700</div>
+
+    <div class="footer">Shubham Kumar • SBI Wallet View</div>
+</div>
+
+<script>
+    // Simple JS dynamic insert (optional)
+    let balance = 234528;
+    document.getElementById("bal").innerText = "₹" + balance.toLocaleString('en-IN');
+</script>
+
+</body>
+</html>
